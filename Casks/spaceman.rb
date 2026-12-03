@@ -12,6 +12,10 @@ cask "spaceman" do
     strategy :github_latest
   end
 
+  # SpaceMan updates itself, so `brew upgrade` leaves it alone (unless
+  # --greedy) instead of fighting the in-app updater.
+  auto_updates true
+
   depends_on macos: ">= :monterey"
 
   app "SpaceMan.app"
