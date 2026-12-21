@@ -1,6 +1,6 @@
 cask "spaceman" do
-  version "0.3.3"
-  sha256 "58dab3df9fcfe3ffd438f39f00bb99d21ecb82141ae815210ff0fd95a61a20e2"
+  version "0.4.0"
+  sha256 "1eb94a6424ff4b610ac539b4fba39f7edb508365387564637310b2ac354a1c1f"
 
   url "https://github.com/ontola/spaceman/releases/download/v#{version}/SpaceMan-macOS.dmg"
   name "SpaceMan"
